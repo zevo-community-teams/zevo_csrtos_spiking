@@ -4,7 +4,7 @@
 /* @standard ANSI C89/90 (Freestanding / No libc)                            */
 /* ========================================================================= */
 
-#include "zevo_scpu_plasticity.h"
+#include "zevo_csrtos_plasticity.h"
 
 #define SCPU_LEAK_DECAY        0.92f
 #define SCPU_REFRACTORY_WINDOW 2.0f

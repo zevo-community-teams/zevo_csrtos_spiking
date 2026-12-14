@@ -4,8 +4,8 @@
 /* @standard ANSI C89/90                                                     */
 /* ========================================================================= */
 
-#ifndef ZEVO_SCPU_GOVERNOR_H
-#define ZEVO_SCPU_GOVERNOR_H
+#ifndef ZEVO_CSRTOS_GOVERNOR_H
+#define ZEVO_CSRTOS_GOVERNOR_H
 
 #define COM1_THR             ((unsigned short)0x03F8U)
 #define COM1_LSR             ((unsigned short)0x03FDU)
@@ -97,4 +97,4 @@ typedef struct {
 
 void kmain(void);
 
-#endif /* ZEVO_SCPU_GOVERNOR_H */
+#endif /* ZEVO_CSRTOS_GOVERNOR_H */

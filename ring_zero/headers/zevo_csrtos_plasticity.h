@@ -4,8 +4,8 @@
 /* @standard ANSI C89/90                                                     */
 /* ========================================================================= */
 
-#ifndef ZEVO_SCPU_PLASTICITY_H
-#define ZEVO_SCPU_PLASTICITY_H
+#ifndef ZEVO_CSRTOS_PLASTICITY_H
+#define ZEVO_CSRTOS_PLASTICITY_H
 
 #include <stddef.h>
 
@@ -53,4 +53,4 @@ void scpu_snn_stdp_hebbian_tick(SCPUModelDynamic *model,
 		const SPUVector8 *input, float dt_step, float modulator_pm);
 void scpu_model_free(SCPUModelDynamic *model);
 
-#endif /* ZEVO_SCPU_PLASTICITY_H */
+#endif /* ZEVO_CSRTOS_PLASTICITY_H */

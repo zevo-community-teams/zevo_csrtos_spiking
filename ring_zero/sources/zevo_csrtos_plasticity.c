@@ -4,7 +4,7 @@
 /* @standard ANSI C89/90 (Freestanding / No libc)                            */
 /* ========================================================================= */
 
-#include "zevo_csrtos_plasticity.h"
+#include <zevo_csrtos_plasticity.h>
 
 #define SCPU_LEAK_DECAY        0.92f
 #define SCPU_REFRACTORY_WINDOW 2.0f
@@ -299,7 +299,7 @@ int scpu_model_resize(SCPUModelDynamic *model, int new_rank) {
 			(old_total_nodes < new_nodes_cnt) ? old_total_nodes : new_nodes_cnt;
 
 	if (model->nodes != NULL
-			&& old_total_nodes > 0 && old_total_nodes <= SCPU_MAX_RANK) {
+			&& old_total_nodes > 0&& old_total_nodes <= SCPU_MAX_RANK) {
 		scpu_copy_bytes(saved_nodes, model->nodes,
 				(size_t) old_total_nodes * sizeof(SCPUDynamicNode));
 		had_old_nodes = 1;
@@ -444,7 +444,7 @@ float scpu_model_hopfield_retrieve(const SCPUModelDynamic *model,
 
 	if (model == NULL || model->edge_weights == NULL
 			|| model->total_nodes
-					<= 0 || model->total_edges <= 0 || query_vector == NULL) {
+					<= 0|| model->total_edges <= 0 || query_vector == NULL) {
 		return 0.0f;
 	}
 
